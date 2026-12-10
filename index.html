@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Leena's Tailoring and Beauty Spot in Omalur, Salem. Tailoring, blouse stitching, beauty services and appointment requests.">
+<meta name="theme-color" content="#7b315c">
+<title>Leena's Tailoring & Beauty Spot | Omalur</title>
+<style>
+:root{--plum:#713052;--rose:#b85e83;--pink:#f8e9ef;--cream:#fffaf7;--gold:#c49a55;--ink:#30252b;--muted:#75666d;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fffaf7ee;backdrop-filter:blur(12px);border-bottom:1px solid #eadde2}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;color:var(--plum);font-size:1.18rem;font-weight:bold}.brand small{display:block;font:normal .68rem Arial;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.links{display:flex;gap:22px;font-size:.92rem}.links a:hover{color:var(--rose)}.navbook,.btn{background:var(--plum);color:white;padding:12px 19px;border-radius:30px;display:inline-block;border:0;font-weight:bold;cursor:pointer}.navbook:hover,.btn:hover{background:var(--rose)}
+.hero{padding:78px 0 68px;background:linear-gradient(115deg,#f8e9ef 0%,#fffaf7 65%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}.eyebrow{color:var(--rose);letter-spacing:3px;text-transform:uppercase;font-size:.76rem;font-weight:bold}.hero h1{font:clamp(2.6rem,6vw,4.7rem)/1.05 Georgia,serif;color:var(--plum);margin:16px 0}.hero p{max-width:550px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn-outline{border:1px solid var(--plum);color:var(--plum);padding:11px 19px;border-radius:30px;font-weight:bold}.hero-art{min-height:350px;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#e9c4d3,#f9edf1 55%,#d8b6c6);display:grid;place-items:center;position:relative;padding:30px;text-align:center}.hero-art:before{content:"";position:absolute;inset:18px;border:1px solid #fff9;border-radius:48% 48% 12px 12px}.art-inner{position:relative;color:var(--plum)}.art-inner .monogram{font:6rem Georgia,serif;color:#fff;text-shadow:0 3px 15px #71305244}.art-inner strong{display:block;font:1.5rem Georgia,serif}.art-inner span{font-size:.75rem;letter-spacing:3px;text-transform:uppercase}
+section{padding:72px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 35px}.section-head h2{font:clamp(2rem,4vw,3rem) Georgia,serif;color:var(--plum);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid #efe2e7;border-radius:18px;padding:25px;box-shadow:0 8px 24px #54243b08}.service .symbol{font-size:1.8rem}.service h3{font:1.35rem Georgia,serif;color:var(--plum);margin:10px 0 5px}.service p{font-size:.94rem;color:var(--muted);margin:0}
+.about{background:var(--pink)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-panel{background:#fff;border-radius:22px;padding:32px;border:1px solid #ead5df}.about h2{font:2.5rem Georgia,serif;color:var(--plum);margin:8px 0}.about p{color:var(--muted)}.checklist{padding:0;list-style:none}.checklist li{margin:10px 0}.checklist li:before{content:"✦";color:var(--gold);margin-right:10px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery-tile{min-height:190px;border-radius:16px;background:linear-gradient(145deg,#f2dce5,#e8c3d2);display:grid;place-items:center;text-align:center;padding:18px;color:var(--plum);font:1.3rem Georgia,serif}.gallery-tile:nth-child(2){background:linear-gradient(145deg,#f5e8d8,#e9c8a6)}.gallery-tile:nth-child(3){background:linear-gradient(145deg,#eadff0,#cdb7d9)}
+.booking{background:#fff}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.booking-info{background:var(--plum);color:#fff;border-radius:20px;padding:30px}.booking-info h3{font:1.8rem Georgia,serif;margin-top:0}.booking-info p{color:#f5dfe9}.booking-info a{color:#fff;text-decoration:underline}.form-card{background:var(--cream);border:1px solid #eee0e6;border-radius:20px;padding:28px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:.88rem;font-weight:bold;color:var(--plum)}input,select,textarea{width:100%;padding:12px;border:1px solid #ddcbd3;border-radius:10px;background:white;font:inherit;color:var(--ink)}textarea{min-height:95px;resize:vertical}.hint{font-size:.8rem;color:var(--muted);margin:12px 0}.status{margin-top:12px;color:var(--plum);font-weight:bold}
+.contact{background:#f8e9ef}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-card{background:#fff;padding:22px;border-radius:16px;text-align:center}.contact-card strong{display:block;color:var(--plum);margin-bottom:5px}
+footer{background:#3d2432;color:#f8e9ef;padding:25px 0;text-align:center;font-size:.88rem}.float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#218c54;color:#fff;border-radius:30px;padding:13px 18px;box-shadow:0 5px 20px #0003;font-weight:bold}
+@media(max-width:760px){.links{display:none}.hero{padding:55px 0}.hero-grid,.about-grid,.booking-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.services{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}.booking-grid{gap:18px}}
+@media(max-width:480px){.services,.gallery-grid,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.navbook{padding:10px 13px;font-size:.85rem}.hero h1{font-size:2.8rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">Leena's <small>Tailoring & Beauty Spot</small></a>
+<div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#booking">Book</a><a href="#contact">Contact</a></div>
+<a class="navbook" href="#booking">Book an appointment</a>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Style • Care • Confidence</div><h1>Stitching your style. Celebrating your beauty.</h1>
+<p>Thoughtful tailoring and beauty services, delivered with personal care in Omalur. Visit us or send an appointment request online.</p>
+<div class="hero-actions"><a class="btn" href="#booking">Book an appointment</a><a class="btn-outline" href="#services">Explore services</a></div></div>
+<div class="hero-art"><div class="art-inner"><div class="monogram">L</div><strong>Made with care</strong><span>For every occasion</span></div></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Our Services</h2><p>Choose a service and send us your appointment request. We will confirm availability and pricing.</p></div>
+<div class="services">
+<article class="service"><div class="symbol">🧵</div><h3>Blouse Stitching</h3><p>Blouse stitching and fitting tailored to your preferred style.</p></article>
+<article class="service"><div class="symbol">👗</div><h3>Chudidhar Stitching</h3><p>Custom stitching for chudidhars and everyday outfits.</p></article>
+<article class="service"><div class="symbol">✨</div><h3>Saree Falls</h3><p>Saree falls and finishing services for a neat drape.</p></article>
+<article class="service"><div class="symbol">🌸</div><h3>Threading & Facial</h3><p>Beauty care services to help you feel refreshed.</p></article>
+<article class="service"><div class="symbol">💄</div><h3>Makeup & Mehendi</h3><p>Makeup and mehendi for celebrations and special occasions.</p></article>
+<article class="service"><div class="symbol">🧖‍♀️</div><h3>Manicure & Pedicure</h3><p>Hand and foot care with a personal touch.</p></article>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+<div><div class="eyebrow">A little about us</div><h2>Personal care, made personal.</h2><p>Leena's Tailoring and Beauty Spot brings tailoring and beauty services together in one welcoming place. We focus on understanding what each customer wants and providing careful, friendly service.</p><ul class="checklist"><li>Tailoring for selected garments</li><li>Beauty services for everyday and special occasions</li><li>Appointment requests through this website or WhatsApp</li></ul></div>
+<div class="about-panel"><div class="eyebrow">Visit our shop</div><h3 style="font:1.6rem Georgia,serif;color:var(--plum)">Leena's Tailoring & Beauty Spot</h3><p>Mettur Main Road,<br>Omalur, Salem,<br>Tamil Nadu – 636455</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Leena%27s+Tailoring+and+Beauty+Spot+Omalur">Find us on Google Maps</a></div>
+</div></section>
+
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">Our work</div><h2>Gallery</h2><p>Replace these sample tiles with real photos of your mom's stitching and beauty work.</p></div>
+<div class="gallery-grid"><div class="gallery-tile">Blouse Designs</div><div class="gallery-tile">Tailoring Details</div><div class="gallery-tile">Beauty & Makeup</div></div></div></section>
+
+<section class="booking" id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's plan your visit</div><h2>Request an Appointment</h2><p>Fill in the details. Your request will be prepared for WhatsApp so the shop can confirm it with you.</p></div>
+<div class="booking-grid"><aside class="booking-info"><h3>We'd love to hear from you</h3><p>Choose your service and preferred date. Your appointment is not confirmed until the shop replies.</p><p><strong>Location</strong><br>Mettur Main Road, Omalur, Salem – 636455</p><p><strong>Booking options</strong><br>Website form + WhatsApp confirmation</p></aside>
+<form class="form-card" id="bookingForm">
+<div class="form-grid">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+<div class="field"><label for="phone">Your phone number *</label><input id="phone" name="phone" required inputmode="tel" placeholder="Your mobile number"></div>
+<div class="field"><label for="service">Service *</label><select id="service" name="service" required><option value="">Select a service</option><option>Blouse stitching</option><option>Chudidhar stitching</option><option>Saree falls</option><option>Threading</option><option>Facial</option><option>Makeup</option><option>Pedicure</option><option>Manicure</option><option>Mehendi</option><option>Other / Multiple services</option></select></div>
+<div class="field"><label for="date">Preferred date *</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="time">Preferred time</label><select id="time" name="time"><option value="">Any convenient time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+<div class="field"><label for="contact">How should we contact you?</label><select id="contact" name="contact"><option>WhatsApp</option><option>Phone call</option></select></div>
+<div class="field full"><label for="notes">Additional details</label><textarea id="notes" name="notes" placeholder="Tell us your design, occasion or any special request"></textarea></div>
+<div class="field full"><button class="btn" type="submit">Send appointment request on WhatsApp</button><p class="hint">This opens WhatsApp with your details filled in. Please press Send in WhatsApp to submit the request. The shop will contact you to confirm.</p><div class="status" id="status" role="status"></div></div>
+</div></form></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Visit or Contact Us</h2></div>
+<div class="contact-grid"><div class="contact-card"><strong>Address</strong>Mettur Main Road, Omalur,<br>Salem, Tamil Nadu – 636455</div><div class="contact-card"><strong>WhatsApp</strong><span>Update the shop number in the website settings.</span></div><div class="contact-card"><strong>Appointments</strong>Use the booking form above to request a visit.</div></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Leena's Tailoring & Beauty Spot. Made with care.</div></footer>
+<a class="float-wa" id="floatWa" href="#booking" aria-label="Book through WhatsApp">WhatsApp Booking</a>
+<script>
+// IMPORTANT: Replace this with the shop's WhatsApp number in international format.
+// India example: 91 followed by the 10-digit mobile number. Do not include + or spaces.
+const SHOP_WHATSAPP_NUMBER = "917338806858";
+document.getElementById("year").textContent = new Date().getFullYear();
+const dateInput = document.getElementById("date");
+const today = new Date(); dateInput.min = new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ if(SHOP_WHATSAPP_NUMBER.includes("X")) {
+   document.getElementById("status").textContent = "Website setup is nearly ready. Add the shop's WhatsApp number in index.html to activate booking.";
+   return;
+ }
+ const data = new FormData(this);
+ const message = [
+  "Appointment request – Leena's Tailoring & Beauty Spot",
+  "Name: "+data.get("name"),
+  "Customer phone: "+data.get("phone"),
+  "Service: "+data.get("service"),
+  "Preferred date: "+data.get("date"),
+  "Preferred time: "+(data.get("time")||"Any convenient time"),
+  "Contact preference: "+data.get("contact"),
+  "Additional details: "+(data.get("notes")||"None"),
+  "Please confirm availability and price."
+ ].join("\n");
+ const url = "https://wa.me/"+SHOP_WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank","noopener");
+ document.getElementById("status").textContent = "WhatsApp opened. Press Send there to submit your request.";
+});
+</script>
+</body></html>
